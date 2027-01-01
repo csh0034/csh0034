@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-development-dark.svg"><img alt="Development: Kotlin, Java, Rust, Spring, Hibernate, Claude Code" src="assets/stack-development-light.svg" width="256"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-dark.svg"><img alt="Data &amp; Media: MySQL, MariaDB, Redis, Kafka, RabbitMQ, LiveKit, WebRTC" src="assets/stack-data-light.svg" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-development-dark.svg"><img alt="Development: Kotlin, Java, Rust, Python, TypeScript, Spring, Hibernate, Claude Code" src="assets/stack-development-light.svg" width="256"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-dark.svg"><img alt="Data &amp; Media: MySQL, MariaDB, PostgreSQL, Redis, Kafka, RabbitMQ, LiveKit, WebRTC" src="assets/stack-data-light.svg" width="256"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-infra-dark.svg"><img alt="Infra: AWS, Kubernetes, Docker, Terraform, Ansible, GitLab CI, Grafana, Prometheus" src="assets/stack-infra-light.svg" width="256"></picture>
 </p>
